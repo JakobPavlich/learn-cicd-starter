@@ -10,7 +10,7 @@ func TestGetAPIKey(t *testing.T) {
 	malformedHeader := http.Header{}
 	malformedHeader.Set("wrongKeyword", "asasadsdsdf")
 	properHeader := http.Header{}
-	properHeader.Set("Authorization", "ApiKey askowei323mdsomdsoo3")
+	properHeader.Set("Authorization", "ApiKey askowei323mdsomdsoo")
 
 	tests := []struct {
 		name    string

@@ -3,11 +3,10 @@ on:
     branches: [main]
 
 jobs:
-  permissions:
-    contents: "read"
-    id-token: "write"
-
   deploy:
+    permissions:
+      contents: "read"
+      id-token: "write"
     name: Deploy
     runs-on: ubuntu-latest
 
